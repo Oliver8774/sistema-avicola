@@ -1,0 +1,13 @@
+# Archivos temporales y de sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Configuración o respaldos locales sensibles
+.env
+*.sql.bak
+
+# Dependencias (si llegas a usar Composer o Node)
+/vendor/
+/node_modules/
