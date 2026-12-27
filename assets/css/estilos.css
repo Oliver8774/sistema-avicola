@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #1f2937;
+}
+
+/* Login */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 360px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-card h1 {
+    font-size: 1.5rem;
+    color: #1b4332;
+    text-align: center;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #6b7280;
+    margin: 0.25rem 0 1.5rem;
+    font-size: 0.9rem;
+}
+
+.login-card label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 0.65rem;
+    margin-bottom: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 0.75rem;
+    background: #2d6a4f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background: #1b4332;
+}
+
+.alerta-error {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 0.65rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+/* Dashboard y menú lateral */
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #1b4332;
+    color: #fff;
+    padding: 1.5rem 1rem;
+}
+
+.sidebar h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.user-info {
+    font-size: 0.85rem;
+    color: #d8f3dc;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #2d6a4f;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 0.6rem 0.75rem;
+    border-radius: 6px;
+    margin-bottom: 0.25rem;
+    font-size: 0.95rem;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.activo {
+    background: #2d6a4f;
+    color: #fff;
+}
+
+.sidebar nav a.salir {
+    margin-top: 1.5rem;
+    color: #fecaca;
+}
+
+.contenido {
+    flex: 1;
+    padding: 2rem;
+}
