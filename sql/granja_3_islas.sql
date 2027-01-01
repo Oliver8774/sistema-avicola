@@ -54,7 +54,8 @@ CREATE TABLE id_records (
 -- Cuadro 9: id_program (Programas sanitarios / desinfección / vacunación)
 CREATE TABLE id_program (
   id_programa INT AUTO_INCREMENT PRIMARY KEY,
-  id_lote INT NOT NULL,
+  id_lote INT NULL,
+  id_galpon INT NULL,
   tarea VARCHAR(60) NOT NULL,
   tipo_actividad ENUM('flameado', 'limpieza', 'desinfeccion', 'vacunacion', 'tratamiento', 'otro') NOT NULL,
   descripcion VARCHAR(150) DEFAULT NULL,
@@ -63,6 +64,9 @@ CREATE TABLE id_program (
   estado TINYINT(1) NOT NULL DEFAULT 0, -- 0: Pendiente, 1: Completada
   CONSTRAINT fk_program_batch
     FOREIGN KEY (id_lote) REFERENCES id_batch(id_lote)
+    ON UPDATE CASCADE ON DELETE CASCADE,
+  CONSTRAINT fk_program_shed
+    FOREIGN KEY (id_galpon) REFERENCES id_shed(id_galpon)
     ON UPDATE CASCADE ON DELETE CASCADE
 ) ENGINE=InnoDB;
 
